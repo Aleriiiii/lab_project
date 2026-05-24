@@ -1,0 +1,40 @@
+.cake {
+    padding: 60px 20px;
+}
+
+/* контейнер просто обгортка */
+.cake-container {
+    background: rgba(255,255,255,0.92);
+    padding: 30px;
+    border-radius: 15px;
+}
+
+/* 🔥 ОЦЕ ГОЛОВНЕ */
+.cake-card {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+/* картинка */
+.cake-card img {
+    width: 400px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+/* текст */
+.cake-info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+}
+
+/* кнопка */
+.cake-info button {
+    margin-top: 20px;
+    align-self: flex-start;
+}

@@ -1,0 +1,45 @@
+/* ===== MOBILE ===== */
+
+@media screen and (max-width: 768px) {
+
+    /* Ховаємо десктоп меню */
+
+    .desktop-menu {
+        display: none !important;
+    }
+
+    /* Показуємо бургер */
+
+    .header-burger {
+        display: flex !important;
+    }
+
+    /* FOOTER */
+
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    /* ABOUT */
+
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .socials {
+        justify-content: center;
+    }
+
+    /* ORDER */
+
+    .order .container {
+        padding: 20px;
+    }
+
+    .order-form input,
+    .order-form textarea {
+        font-size: 14px;
+    }
+}
